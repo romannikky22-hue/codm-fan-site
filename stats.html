@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stats</title>
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+nav a { color: white; margin: 10px; }
+.box {
+    background: #020617;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="loadouts.html">Loadouts</a>
+<a href="tips.html">Tips</a>
+<a href="stats.html">Stats</a>
+</nav>
+
+<h1>K/D Calculator 📊</h1>
+
+<div class="box">
+<input type="number" id="k" placeholder="Kills">
+<input type="number" id="d" placeholder="Deaths">
+<br><br>
+<button onclick="calc()">Calculate</button>
+
+<p id="res"></p>
+</div>
+
+<script>
+function calc() {
+let k = document.getElementById("k").value;
+let d = document.getElementById("d").value;
+
+if(d == 0){
+document.getElementById("res").innerText = "Infinity";
+}else{
+document.getElementById("res").innerText = (k/d).toFixed(2);
+}
+}
+</script>
+
+</body>
+</html>
